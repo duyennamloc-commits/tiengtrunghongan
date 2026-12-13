@@ -52,7 +52,8 @@ nav.main a.active{background:var(--green);color:#fff}
 .hero h1 span{color:var(--yellow)}
 .hero p{max-width:560px;font-size:18px;opacity:.95}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.hero .cn{font-size:22px;letter-spacing:3px;opacity:.95}
+.cn{font-family:"LXGW WenKai TC","KaiTi","STKaiti",serif;font-weight:300;font-style:normal}
+.hero .cn{font-size:28px;letter-spacing:4px;opacity:.97}
 .hero .slogan-vi{font-style:italic;font-size:20px;color:var(--yellow);margin-top:2px}
 
 .features{margin-top:-46px;position:relative;z-index:2}
@@ -214,6 +215,7 @@ form.reg .btn{width:100%;margin-top:16px;font-size:17px}
 .programs a:hover{border-color:var(--green);background:var(--green-soft);text-decoration:none}
 .programs span{flex:0 0 auto;width:40px;height:40px;border-radius:50%;background:var(--green-soft);display:grid;place-items:center;font-size:20px}
 footer .slogan{font-style:italic;color:var(--yellow)}
+footer .slogan .cn{font-size:20px;letter-spacing:2px}
 .gallery.th img{aspect-ratio:16/10}
 
 /* ---- Teachers ---- */

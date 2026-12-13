@@ -15,9 +15,9 @@ const BRANCHES = [
     { code: "CS5", addr: "SN 08, TTTM Hoàng Gia, Khu Phố 2, Xã Thiệu Hóa", phone: "0912345678" },
   ]},
   { tinh: "Nghệ An", items: [
-    { code: "CS6", addr: "Số 105 Phạm Đình Toái, Phường Vinh Phú", phone: "0912345678" },
-    { code: "CS8", addr: "20 Duy Tân B, Phường Trường Vinh", phone: "0912345678" },
-    { code: "CS9", addr: "LK31-06 Khu đô thị mới Tecco Vinh Tân, đường Phạm Hồng Sơn, Phường Trường Vinh", phone: "0912345678" },
+    { code: "CS6", addr: "Số 105 Phạm Đình Toái, Phường Vinh Phú", phone: "0965390186" },
+    { code: "CS8", addr: "20 Duy Tân B, Phường Trường Vinh", phone: "0839897688" },
+    { code: "CS9", addr: "LK31-06 Khu đô thị mới Tecco Vinh Tân, đường Phạm Hồng Sơn, Phường Trường Vinh", phone: "0865988137" },
   ]},
 ];
 
